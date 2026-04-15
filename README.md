@@ -1,0 +1,2 @@
+# Kamera
+Sensör/Kamera
